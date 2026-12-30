@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spinback · Mídia kit 2027</title>
+<meta name="description" content="Spinback, DJ e produtor de Tech House de Brasília. Release, charts, lançamentos, sets, fotos e booking.">
+<meta property="og:title" content="Spinback · Mídia kit 2027">
+<meta property="og:description" content="DJ e produtor de Tech House. #33 e #46 no Top 100 do Beatport.">
+<meta property="og:image" content="https://midiakit-spinback.vercel.app/assets/og.jpg">
+<meta property="og:url" content="https://midiakit-spinback.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://midiakit-spinback.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#B5121B">
+<link rel="icon" href="assets/logo/favicon.png">
+<link rel="preload" href="assets/fontes/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/sets/hero.webp" as="image" media="(min-width:901px)">
+<link rel="preload" href="assets/sets/hero-cel.webp" as="image" media="(max-width:900px)">
+<link rel="stylesheet" href="assets/cx/grain-overlay.css?v=13">
+<link rel="stylesheet" href="estilo.css?v=13">
+</head>
+<body class="carregando">
+<div class="loader" id="loader" aria-hidden="true">
+  <svg class="arcos" viewBox="0 0 100 100"></svg>
+  <img src="assets/logo/clara.webp" alt="" width="2474" height="702">
+</div>
+<div data-cx="grain-overlay" data-fixo="sim" data-opacidade="0.03" data-tamanho="36" data-velocidade="10" data-mistura="multiply"></div>
+
+<header class="topo" id="topo">
+  <a href="#inicio" class="topo-logo" aria-label="Spinback, início"><img src="assets/logo/vermelha.webp" alt="" width="2474" height="702"></a>
+  <nav aria-label="Seções"><a href="#bio">Bio</a><a href="#charts">Charts</a><a href="#musicas">Músicas</a><a href="#aovivo">Ao vivo</a><a href="#fotos">Fotos</a></nav>
+  <a href="#booking" class="topo-cta">Booking</a>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-palco">
+    <h1 class="oculto">Spinback</h1>
+    <picture><source media="(max-width:900px)" srcset="assets/sets/hero-cel.webp"><img src="assets/sets/hero.webp" alt="Spinback tocando à beira do lago, em Brasília, com a logo vermelha no céu atrás dele" width="1920" height="1080"></picture>
+    <video id="hv" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div class="gel" aria-hidden="true"></div>
+    <div class="hero-pe"><p>DJ e produtor<br>de Tech House</p><p>Brasília, DF</p><p>Mídia kit<br>2027</p></div>
+  </div>
+</section>
+
+<section class="bio" id="bio">
+  <h2 class="titulo bio-t1">Duas décadas</h2>
+  <div class="bio-foto giro" data-giro><img src="assets/fotos/bio.webp" alt="Spinback de óculos escuros com os punhos à frente" width="1200" height="1500"><img class="borrao" src="assets/fotos/bio-giro.webp" alt="" width="900" height="1125"></div>
+  <div class="titulo bio-t2" role="presentation">de <em>discotecagem</em></div>
+  <div class="bio-texto">
+    <div id="release">
+        <p class="lead">Spinback é DJ e produtor especializado em Tech House, reconhecido por trazer uma energia única a cada produção, combinando linhas de baixo poderosas e grooves cativantes.</p>
+        <div class="resto" id="resto">
+          <p>Suas performances e produções são projetadas para se conectar com o público e manter a vibração da pista de dança elevada. Com um estilo minimalista, Spinback cria faixas que equilibram ritmos intensos e elementos marcantes de Tech House, tornando cada track uma experiência memorável.</p>
+          <p>Seus lançamentos recentes saíram pela LA Groove Records, selo da Monkey in Space/Universal Music/Virgin Music no Brasil, e pela Lemon Drops, gravadora do DJ e produtor brasileiro KVSH.</p>
+          <p hidden>“Mirage” alcançou a posição #33 e “My Love” chegou à #46 no Top 100 do Beatport. “So Easy” foi destaque no Hype Picks do Beatport, “Heaven” ultrapassou 10.000 plays em apenas cinco dias e “In My Dreams” alcançou a 9ª posição no Top 50 do Radar Eletrônico da Deezer, ao lado de nomes como Alok, Öwnboss e Cat Dealers.</p>
+          <p>Com uma trajetória sólida e produções que se destacam em plataformas globais, Spinback está pronto para levar seu som para os maiores palcos do mundo.</p>
+        </div>
+      </div>
+      <div class="acoes">
+        <button class="btn btn-linha so-cel" id="vermais" aria-expanded="false" aria-controls="resto"><span>Ver mais</span><i>+</i></button>
+        <button class="btn" id="copiar">Copiar release <i>⧉</i></button>
+        <a class="btn btn-linha" data-presskit>Presskit <i>↗</i></a>
+      </div>
+  </div>
+  <dl class="ficha">
+    <div><dt>Litoral sul da Bahia</dt><dd>DJ residente na Ufo’s Time e em outras casas noturnas da região de Porto Seguro e Ilhéus.</dd></div>
+    <div><dt>DJ Beats e Pocket DJ</dt><dd>Formação da equipe DJ Beats e criação do projeto Pocket DJ, com sets publicados no YouTube.</dd></div>
+    <div><dt>Brasília</dt><dd>Presença em casas como HNK Living Aeroporto e Weeknd e na label party Last Night.</dd></div>
+  </dl>
+</section>
+
+<section class="frase" id="frase">
+  <p class="frase-texto"><span data-desliza=".15">A música</span><span data-desliza=".6">que move</span><span data-desliza=".3">seu mundo.</span></p>
+  <canvas id="disco" role="img" aria-label="Retrato de Spinback em anéis de disco que giram até formar a foto"></canvas>
+</section>
+
+<section class="secao charts" id="charts">
+  <h2 class="titulo">Charts</h2>
+  <ol class="charts-lista">
+    <li><b><i>#</i>33</b><strong>Mirage</strong><span>Top 100 do Beatport</span></li>
+    <li><b><i>#</i>46</b><strong>My Love</strong><span>Top 100 do Beatport</span></li>
+    <li><b><i>#</i>9</b><strong>In My Dreams</strong><span>Top 50 do Radar Eletrônico da Deezer</span></li>
+  </ol>
+  <div class="charts-pe"><p><strong>So Easy</strong>Selecionada no Hype Picks do Beatport</p><p><strong>Heaven</strong>+10 mil plays em apenas 5 dias</p></div>
+</section>
+
+<section class="numeros" id="numeros"><h2 class="titulo">Números</h2><div id="colunas"></div></section>
+
+<section class="musicas" id="musicas">
+  <h2 class="titulo">Músicas</h2>
+  <div class="capa-palco" id="capapalco"><div class="vinil" aria-hidden="true"><img src="assets/logo/clara.webp" alt=""></div><img id="capa" alt="" width="800" height="800"></div>
+  <div class="lado">
+    <div class="tracks" id="tracks" role="group" aria-label="Escolher faixa"></div>
+    <div class="agora" aria-live="polite"><p id="anota"></p><p id="aselo"></p></div>
+    <div class="acoes"><button class="btn btn-verm" id="ouvir">Ouvir aqui <i>▶</i></button><a class="btn btn-linha" id="abrir" target="_blank" rel="noopener"></a></div>
+    <div class="player" id="player" hidden></div>
+    <div class="links mono"><a href="https://open.spotify.com/artist/07uqZsMiAuqveSVLHhgTfH" target="_blank" rel="noopener">Spotify ↗</a><a href="https://www.beatport.com/pt/artist/spinback/82589" target="_blank" rel="noopener">Beatport ↗</a><a href="https://soundcloud.com/spinbackbr" target="_blank" rel="noopener">SoundCloud ↗</a></div>
+  </div>
+</section>
+
+<section class="aovivo" id="aovivo">
+  <div class="abre-set"><div class="abre-palco">
+    <h2 class="oculto">Ao vivo</h2>
+    <video class="vivo" muted loop playsinline preload="none" poster="assets/sets/vivo.webp" src="assets/video/vivo.mp4"></video>
+    <canvas aria-hidden="true"></canvas>
+    <a class="btn btn-verm" data-set="3">Assistir ao set na orla <i>▶</i></a>
+  </div></div>
+</section>
+
+<section class="sets" id="sets">
+  <h2 class="titulo">Sets</h2>
+  <div class="sets-grade" id="setsgrade"></div>
+  <a class="btn btn-verm" href="https://www.youtube.com/@spinbackbr/videos" target="_blank" rel="noopener">Todos no YouTube <i>↗</i></a>
+</section>
+
+<section class="palcos" id="palcos">
+  <img class="palcos-foto" src="assets/fotos/palcos.webp" alt="Spinback com o braço erguido atrás da controladora, sob filtro vermelho" width="2200" height="1467" loading="lazy">
+  <div class="palcos-corpo">
+    <h2>Onde já tocou</h2>
+    <div class="praca"><h3>Brasília</h3><p>HNK Living Aeroporto</p><p>Weeknd</p><p>Last Night <small>label party</small></p></div>
+    <div class="praca"><h3>Sul da Bahia</h3><p>Ufo’s Time <small>residência</small></p></div>
+  </div>
+</section>
+
+<section class="fotos" id="fotos">
+  <div class="roda-palco">
+    <h2 class="titulo">Fotos</h2>
+    <div class="roda" id="roda">
+      <figure><img src="assets/fotos/defected.webp" alt="Spinback de óculos escuros segurando os fones" width="1000" height="1500"></figure>
+      <figure><img src="assets/fotos/cdj.webp" alt="Spinback com as mãos na controladora" width="1500" height="1001"></figure>
+      <figure><img src="assets/fotos/frente.webp" alt="Spinback estendendo os fones para a câmera" width="1000" height="1500"></figure>
+      <figure><img src="assets/fotos/braco.webp" alt="Spinback com o braço erguido atrás da controladora" width="1500" height="1000"></figure>
+      <figure><img src="assets/fotos/punhos.webp" alt="Spinback com os punhos à frente" width="1000" height="1500"></figure>
+    </div>
+    <a class="btn" data-presskit>Presskit · fotos em alta <i>↗</i></a>
+  </div>
+</section>
+
+<section class="redes" id="redes">
+  <h2 class="titulo">Siga Spinback nas redes</h2>
+  <div class="redes-foto"><img src="assets/fotos/redes.webp" alt="Spinback com as mãos na controladora, em vermelho e preto" width="2000" height="1335" loading="lazy"><ul id="listaredes"></ul></div>
+</section>
+</main>
+
+<section class="booking" id="booking">
+  <div class="booking-corpo">
+    <h2 class="titulo">Vamos fechar uma data?</h2>
+    <div><a class="contato" data-zap><small>WhatsApp</small><span>(61) 99690-1090</span></a>
+    <button class="contato" id="email"><small>E-mail, toque para copiar</small><span>spinbackbr@gmail.com</span></button></div>
+  </div>
+  <div class="dupla" id="dupla"><img src="assets/fotos/booking.webp" alt="Retrato de Spinback com os fones no pescoço, em dupla exposição vermelha" width="1400" height="1628"><img class="fantasma" src="assets/fotos/booking-verm.webp" alt="" width="1000" height="1163"></div>
+</section>
+<footer class="rodape"><svg class="arcos" viewBox="0 0 100 100" aria-hidden="true"></svg><img src="assets/logo/vermelha.webp" alt="Spinback" width="2474" height="702" loading="lazy"><div class="mono"><span>Mídia kit 2027</span><span>Tech House, Brasília</span><button id="voltar">Voltar o disco ↑</button></div></footer>
+
+<dialog id="tela" aria-label="Set em vídeo"><button id="fechar" aria-label="Fechar vídeo">Fechar ×</button><div></div></dialog>
+<div class="aviso mono" role="status" id="aviso"></div>
+<script src="config.js?v=13"></script><script src="app.js?v=13"></script>
+<script src="assets/cx/grain-overlay.js?v=13"></script>
+</body>
+</html>
